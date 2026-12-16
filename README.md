@@ -1,5 +1,5 @@
-# 🌌 Hybrid Mesh Vault: Zero-Cost Disaggregated Compute & Storage for AI Agents & Homelabs
-For AI engineers and homelab enthusiasts, Hybrid Mesh Vault solves the frustrating resource mismatch between cloud compute and edge storage, providing a clear path to 100% $0/month sovereign infrastructure.
+# <h1>Hybrid Mesh Vault: Sovereign AI Infrastructure for Engineers and Homelab Enthusiasts</h1>
+As an AI engineer or homelab enthusiast, are you tired of the frustrating resource mismatch between cloud compute and edge storage? Hybrid Mesh Vault solves this problem, providing a clear path to 100% $0/month sovereign infrastructure. With **zero-credentials** and **read-only operation**, our solution ensures secure data transfer and storage, allowing you to process in 15GB cloud RAM and store in 500GB+ edge homelab, all while maintaining 100% free cloud disk space.
 
 [![License: MIT](https://img.shields.io/badge/License-MIT-blue.svg)](https://opensource.org/licenses/MIT)
 [![Mesh: Tailscale](https://img.shields.io/badge/Network-Tailscale_WireGuard-1f2937.svg)](https://tailscale.com)
@@ -7,6 +7,8 @@ For AI engineers and homelab enthusiasts, Hybrid Mesh Vault solves the frustrati
 [![RAM Optimized](https://img.shields.io/badge/RAM_Buffer-/dev/shm-emerald.svg)]()
 [![Agent Skill Ready](https://img.shields.io/badge/Agent_Skill-Claude_%2F_Antigravity_%2F_OpenCode-purple.svg)](skills/hybrid-mesh-vault/SKILL.md)
 [![Companion Ecosystem](https://img.shields.io/badge/Companion-Infinite_AI_Mesh-cyan.svg)](https://github.com/PabloIan92/infinite-ai-mesh)
+[![SSRF Protection](https://img.shields.io/badge/SSRF_Protection-Enabled-red.svg)]()
+[![Privacy Policy](https://img.shields.io/badge/Privacy_Policy-Available-blue.svg)](https://github.com/PabloIan92/hybrid-mesh-vault/blob/main/PRIVACY.md)
 
 ### **Process in 15GB Cloud RAM. Store in 500GB+ Edge Homelab. 100% $0/month Sovereign Infrastructure.**
 
