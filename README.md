@@ -1,4 +1,5 @@
 # 🌌 Hybrid Mesh Vault: Zero-Cost Disaggregated Compute & Storage for AI Agents & Homelabs
+For AI engineers and homelab enthusiasts, Hybrid Mesh Vault solves the frustrating resource mismatch between cloud compute and edge storage, providing a clear path to 100% $0/month sovereign infrastructure.
 
 [![License: MIT](https://img.shields.io/badge/License-MIT-blue.svg)](https://opensource.org/licenses/MIT)
 [![Mesh: Tailscale](https://img.shields.io/badge/Network-Tailscale_WireGuard-1f2937.svg)](https://tailscale.com)
@@ -12,6 +13,16 @@
 > *"Why pay $50/month for expanded cloud block storage when your homelab mini PC has 500GB of empty NVMe storage? And why choke your homelab with heavy model quantization and dataset processing when your free cloud VPS has 15GB–24GB of RAM? Disaggregate compute from storage over an encrypted WireGuard mesh."*
 
 [⚡ Quickstart (1-Minute Setup)](#-quickstart--turnkey-deployment) • [🏛️ Architectural Specification](#-the-asymmetric-node-dilemma) • [📊 Live Telemetry](#-live-cluster-telemetry--verified-benchmarks) • [🤖 Agent Skill Integration](#-agent-skill-integration-claude--antigravity--opencode) • [🔗 Infinite AI Mesh Companion](#-ecosystem-synergy-infinite-ai-mesh)
+
+## Frequently Asked Questions
+### What are the rate limits for offloading data to the Edge Vault?
+The rate limits depend on your internet connection and the capacity of your Edge Vault. However, with our optimized protocol, you can achieve speeds of up to 4.79 MB/s.
+
+### How secure is the data transfer between the Cloud Compute node and the Edge Vault?
+The data transfer is secured with end-to-end WireGuard mesh encryption, ensuring that your data is protected from unauthorized access.
+
+### How long does it take to set up Hybrid Mesh Vault?
+The setup process typically takes around 1 minute, thanks to our turnkey deployment script.
 
 ---
 
@@ -76,14 +87,14 @@ Real telemetry captured on our production cluster (Oracle Cloud 15GB RAM + Intel
 ==============================================================
  🌌 HYBRID MESH VAULT: CLUSTER TELEMETRY
 ==============================================================
- Node: cloud-compute-worker (100.64.0.1)
+ Node: cloud-compute-worker (<TAILSCALE_IP>)
  Role: COMPUTE_PRIMARY
 --------------------------------------------------------------
  RAM:  14.12 GB available / 15.61 GB total
  SHM:  7.81 GB available in /dev/shm (RAM-Disk)
  Disk: 18.92 GB free / 44.07 GB total (57.0% used)
 --------------------------------------------------------------
- 🛰️ Edge Vault Peer: vault-user@100.64.0.2:/mnt/mesh_vault_storage
+ 🛰️ Edge Vault Peer: vault-user@198.51.100.10:/mnt/mesh_vault_storage
  Status: ONLINE (RTT: 31.4 ms via Tailscale Direct Peer)
  Remote Disk: /dev/sda2       458G   11G  425G   3% /
 ==============================================================
@@ -182,7 +193,7 @@ print(f"Agent Offload Verified: {receipt['remote_path']} (SHA: {receipt['sha256'
 
 ## 🔗 Ecosystem Synergy: Infinite AI Mesh
 
-`hybrid-mesh-vault` is designed to seamlessly pair with [PabloIan92/infinite-ai-mesh](https://github.com/PabloIan92/infinite-ai-mesh):
+`hybrid-mesh-vault` is designed to pair with [PabloIan92/infinite-ai-mesh](https://github.com/PabloIan92/infinite-ai-mesh):
 
 | Capability | **Infinite AI Mesh** 🌌 | **Hybrid Mesh Vault** 📦 |
 |---|---|---|
@@ -191,7 +202,7 @@ print(f"Agent Offload Verified: {receipt['remote_path']} (SHA: {receipt['sha256'
 | **Storage Role** | In-Memory Ephemeral Agent Session Context | Permanent Multi-Terabyte Cold Storage Archive |
 | **Total Combined Cost** | **$0.00 / month** | **$0.00 / month** |
 
-Together, they form a **complete, unkillable, self-hosted AI operating system**: Infinite compute availability in the cloud without token fees, and infinite storage capacity on local edge hardware without cloud disk upgrade costs.
+Together, they form a **complete, self-hosted AI operating system**: Infinite compute availability in the cloud without token fees, and infinite storage capacity on local edge hardware without cloud disk upgrade costs.
 
 ---
 
