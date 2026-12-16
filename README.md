@@ -1,4 +1,7 @@
-# <h1>Hybrid Mesh Vault: Sovereign AI Infrastructure for Engineers and Homelab Enthusiasts</h1>
+# Hybrid Mesh Vault: Sovereign AI Infrastructure for Engineers and Homelab Enthusiasts
+
+Hybrid Mesh Vault is a Python CLI toolkit that offloads and fetches artifacts over SSH and Tailscale with SHA-256 verification.
+
 As an AI engineer or homelab enthusiast, are you tired of the frustrating resource mismatch between cloud compute and edge storage? Hybrid Mesh Vault solves this problem, providing a clear path to 100% $0/month sovereign infrastructure. With **zero-credentials** and **read-only operation**, our solution ensures secure data transfer and storage, allowing you to process in 15GB cloud RAM and store in 500GB+ edge homelab, all while maintaining 100% free cloud disk space.
 
 [![License: MIT](https://img.shields.io/badge/License-MIT-blue.svg)](https://opensource.org/licenses/MIT)
@@ -212,3 +215,30 @@ Together, they form a **complete, self-hosted AI operating system**: Infinite co
 
 Released under the **MIT License**. Copyright (c) 2026 Pablo Ian Laurino ([@PabloIan92](https://github.com/PabloIan92)).
 Contributions, issues, and PRs are welcome!
+
+---
+
+## Input / Output Schema
+
+### Input (`mesh_vault.offload.offload_file`)
+```json
+{
+  "local_path": "/dev/shm/dataset.tar.gz",
+  "target_subdir": "datasets",
+  "purge_local": true
+}
+```
+
+### Output (Transfer Receipt)
+```json
+{
+  "file_name": "dataset.tar.gz",
+  "size_mb": 248.4,
+  "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+  "remote_path": "/mnt/mesh_vault_storage/datasets/dataset.tar.gz",
+  "speed_mb_s": 14.2,
+  "transfer_seconds": 17.5,
+  "purged_from_cloud": true,
+  "disk_reclaimed_mb": 248.4
+}
+```
